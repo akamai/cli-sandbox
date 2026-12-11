@@ -28,7 +28,7 @@
     "easy-table": "1.2.0",
     "find-java-home": "2.0.0",
     "fs-extra": "^11.4.1",
-    "glob": "^11.1.0",
+    "glob": "^15.0.3",
     "got": "^14.6.6",
     "inquirer": "^12.11.1",
     "jsonschema": "1.5.0",
